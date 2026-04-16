@@ -1,0 +1,174 @@
+.flex {
+    display: flex;
+}
+
+/* headings */
+h1 {
+    font-size: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+}
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.large-text {
+    font-size: 24px;
+}
+
+/* buttons */
+.fake-button {
+    background: #E5AF42;
+    text-align: center;
+    line-height: 3;
+    border: 1px solid black;
+}
+
+.fake-button:hover,
+.blue-hover:hover {
+    background: #4278e5;
+    color: white;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* links */
+a {
+    text-decoration: none;
+    color: black;
+}
+
+main a:hover,
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* header + footer */
+header, footer {
+    background: #E5AF42;
+}
+
+header {
+    height: 150px;
+    margin-bottom: 25px;
+}
+
+header img {
+    width: 100px;
+    height: 100px;
+    margin: 25px;
+}
+
+main {
+    margin-bottom: 50px;
+}
+
+footer {
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* index */
+.index img {
+    width: 300px;
+    margin-left: 25px;
+    margin-bottom: 50px;
+}
+
+.index .flex:last-of-type {
+    justify-content: center;
+    gap: 150px;
+}
+
+.index .fake-button {
+    width: 250px;
+}
+
+/* booking */
+.booking-page {
+    width: 600px;
+    margin: auto;
+    text-align: center;
+    font-size: 18px;
+}
+
+.day-selector {
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.day-selector li {
+    width: 60px;
+    margin-right: 20px;
+    border: 1px solid black;
+    list-style: none;
+}
+
+.small-button {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+.top-margin {
+    margin-top: 24px;
+    margin-bottom: 12px;
+}
+
+.clicked {
+    background: #E5AF42;
+}
+
+#clear-button {
+    width: 200px;
+}
+
+/* contact */
+.contact {
+    height: 420px;
+    text-align: center;
+}
+
+.contact form {
+    width: 474px;
+    margin: auto;
+}
+
+.contact .flex {
+    margin-bottom: 24px;
+    justify-content: center;
+}
+
+.contact label {
+    width: 150px;
+    text-align: right;
+    margin-right: 24px;
+}
+
+.contact input,
+.contact textarea,
+.contact button {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    line-height: 24px;
+    border: 1px solid black;
+}
+
+.contact textarea {
+    height: 150px;
+}
+
+.contact input,
+.contact textarea {
+    width: 300px;
+}
+
+.contact button {
+    width: 302px;
+    margin-left: 174px;
+}
